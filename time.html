@@ -1,0 +1,40 @@
+<body>
+    <h1>Downloding : <span>0%</span></h1>
+<script>
+    let p=0;
+   let h = setInterval(function(){
+    if(p<=100){
+        document.querySelector("span").textContent=p + "%";
+        p+=10;}
+        else {
+        document.querySelector("h1").textContent= "Downloded";
+        }
+    
+   },500)
+
+/* let count = 1;
+
+let s = setInterval(function() {
+    if (count <= 10) {
+        console.log(count);
+        count++;
+    } else if (count > 10) {
+        console.log("its done");
+        clearInterval(s);
+    }
+}, 1000); */
+
+
+
+
+/*     let r =setTimeout(function(){
+        console.log("hii");
+    } ,3000)
+    clearTimeout(r);
+
+    let s =setInterval(function(){
+        console.log("byee");
+    }, 3000)
+    clearInterval(s); */
+</script>
+</body>
